@@ -1,5 +1,6 @@
 **CGM Watch 2 (Nightscout meets Garmin) by andreas-may**
-
+*URL muss ohne http:// und token eingegeben werden
+*Zeichen hinter der TLD erzeugen Fehlermeldung. Daher keine Tokenübergabe möglich
 
 Fehlermeldungen:
 * Fehler -104
@@ -11,8 +12,6 @@ Fehlermeldungen:
 
 * URL? / Nightscout? 
   Wenn URL mit / endet
-
-**Nightscout Watch by Phimby**
 
 **Nightscout Widget by Phimby**
 *Unter Heroku ist site name ist die subdomain der Nightscoutinstallation: (http:// und .herokuapp.com müssen weggelassen werden)
