@@ -1,3 +1,4 @@
+Fehler -104 ?
 
 Fehler -300 (Trotz token nach Aktivierung authentication)
 
