@@ -17,6 +17,7 @@ Fehlermeldungen:
 *Unter Heroku ist site name ist die subdomain der Nightscoutinstallation: (http:// und .herokuapp.com müssen weggelassen werden)
 *Menüpunkte Graphs und Setting sind vertauscht. (Settigs zeigt Graphs an und umgekehrt)
 *Übergabe security token nicht möglich, das kein FQDN eingegeben wird
+
 Fehlermeldungen:
 * Fehler  -300
    +Wenn bei Heroku FQDN angegeben statt site-name
